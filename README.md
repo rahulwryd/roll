@@ -240,5 +240,5 @@ Roll is a personal learning project focused on Java web development, MVC archite
 
 **Rahul Kumar**
 
-- GitHub: [prollyrahul](https://github.com/prollyrahul)
-- LinkedIn: [prollyrahul](https://www.linkedin.com/in/prollyrahul)
+- GitHub: [Rahul](https://github.com/rahulwryd)
+- LinkedIn: [Rahul](https://www.linkedin.com/in/rahulwryd)
